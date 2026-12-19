@@ -1,0 +1,956 @@
+{
+  "version": 1,
+  "total": 50,
+  "samples": [
+    {
+      "id": "simple_01_login",
+      "tier": "simple",
+      "slug": "login",
+      "theme": "orange_light",
+      "brand": "Cortex",
+      "seed": 7,
+      "source": "synthetic (self-generated)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "image_size": [
+        1280,
+        840
+      ],
+      "mockup": "data/mockups/simple/simple_01_login.png",
+      "ground_truth_html": "data/ground_truth/simple/simple_01_login.html"
+    },
+    {
+      "id": "simple_02_signup",
+      "tier": "simple",
+      "slug": "signup",
+      "theme": "rose_light",
+      "brand": "Kinetic",
+      "seed": 7,
+      "source": "synthetic (self-generated)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "image_size": [
+        1280,
+        800
+      ],
+      "mockup": "data/mockups/simple/simple_02_signup.png",
+      "ground_truth_html": "data/ground_truth/simple/simple_02_signup.html"
+    },
+    {
+      "id": "simple_03_pricing_3",
+      "tier": "simple",
+      "slug": "pricing_3",
+      "theme": "orange_light",
+      "brand": "Voltix",
+      "seed": 7,
+      "source": "synthetic (self-generated)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "image_size": [
+        1280,
+        800
+      ],
+      "mockup": "data/mockups/simple/simple_03_pricing_3.png",
+      "ground_truth_html": "data/ground_truth/simple/simple_03_pricing_3.html"
+    },
+    {
+      "id": "simple_04_hero_nav",
+      "tier": "simple",
+      "slug": "hero_nav",
+      "theme": "indigo_light",
+      "brand": "Brightly",
+      "seed": 7,
+      "source": "synthetic (self-generated)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "image_size": [
+        1280,
+        800
+      ],
+      "mockup": "data/mockups/simple/simple_04_hero_nav.png",
+      "ground_truth_html": "data/ground_truth/simple/simple_04_hero_nav.html"
+    },
+    {
+      "id": "simple_05_contact",
+      "tier": "simple",
+      "slug": "contact",
+      "theme": "rose_light",
+      "brand": "Orbit",
+      "seed": 7,
+      "source": "synthetic (self-generated)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "image_size": [
+        1280,
+        800
+      ],
+      "mockup": "data/mockups/simple/simple_05_contact.png",
+      "ground_truth_html": "data/ground_truth/simple/simple_05_contact.html"
+    },
+    {
+      "id": "simple_06_cta_page",
+      "tier": "simple",
+      "slug": "cta_page",
+      "theme": "mono_minimal",
+      "brand": "Aurora",
+      "seed": 7,
+      "source": "synthetic (self-generated)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "image_size": [
+        1280,
+        800
+      ],
+      "mockup": "data/mockups/simple/simple_06_cta_page.png",
+      "ground_truth_html": "data/ground_truth/simple/simple_06_cta_page.html"
+    },
+    {
+      "id": "simple_07_features_3",
+      "tier": "simple",
+      "slug": "features_3",
+      "theme": "emerald_light",
+      "brand": "Mosaic",
+      "seed": 7,
+      "source": "synthetic (self-generated)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "image_size": [
+        1280,
+        800
+      ],
+      "mockup": "data/mockups/simple/simple_07_features_3.png",
+      "ground_truth_html": "data/ground_truth/simple/simple_07_features_3.html"
+    },
+    {
+      "id": "simple_08_team_4",
+      "tier": "simple",
+      "slug": "team_4",
+      "theme": "indigo_light",
+      "brand": "Pixelwise",
+      "seed": 7,
+      "source": "synthetic (self-generated)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "image_size": [
+        1280,
+        800
+      ],
+      "mockup": "data/mockups/simple/simple_08_team_4.png",
+      "ground_truth_html": "data/ground_truth/simple/simple_08_team_4.html"
+    },
+    {
+      "id": "simple_09_testimonials_3",
+      "tier": "simple",
+      "slug": "testimonials_3",
+      "theme": "emerald_light",
+      "brand": "Zenith",
+      "seed": 7,
+      "source": "synthetic (self-generated)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "image_size": [
+        1280,
+        800
+      ],
+      "mockup": "data/mockups/simple/simple_09_testimonials_3.png",
+      "ground_truth_html": "data/ground_truth/simple/simple_09_testimonials_3.html"
+    },
+    {
+      "id": "simple_10_faq_page",
+      "tier": "simple",
+      "slug": "faq_page",
+      "theme": "orange_light",
+      "brand": "Lumen",
+      "seed": 7,
+      "source": "synthetic (self-generated)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "image_size": [
+        1280,
+        800
+      ],
+      "mockup": "data/mockups/simple/simple_10_faq_page.png",
+      "ground_truth_html": "data/ground_truth/simple/simple_10_faq_page.html"
+    },
+    {
+      "id": "simple_11_settings_toggles",
+      "tier": "simple",
+      "slug": "settings_toggles",
+      "theme": "navy_corp",
+      "brand": "Quanta",
+      "seed": 7,
+      "source": "synthetic (self-generated)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "image_size": [
+        1280,
+        800
+      ],
+      "mockup": "data/mockups/simple/simple_11_settings_toggles.png",
+      "ground_truth_html": "data/ground_truth/simple/simple_11_settings_toggles.html"
+    },
+    {
+      "id": "simple_12_coming_soon",
+      "tier": "simple",
+      "slug": "coming_soon",
+      "theme": "teal_light",
+      "brand": "Nimbus",
+      "seed": 7,
+      "source": "synthetic (self-generated)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "image_size": [
+        1280,
+        800
+      ],
+      "mockup": "data/mockups/simple/simple_12_coming_soon.png",
+      "ground_truth_html": "data/ground_truth/simple/simple_12_coming_soon.html"
+    },
+    {
+      "id": "simple_13_not_found",
+      "tier": "simple",
+      "slug": "not_found",
+      "theme": "orange_light",
+      "brand": "Cortex",
+      "seed": 7,
+      "source": "synthetic (self-generated)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "image_size": [
+        1280,
+        800
+      ],
+      "mockup": "data/mockups/simple/simple_13_not_found.png",
+      "ground_truth_html": "data/ground_truth/simple/simple_13_not_found.html"
+    },
+    {
+      "id": "simple_14_stats_row",
+      "tier": "simple",
+      "slug": "stats_row",
+      "theme": "emerald_light",
+      "brand": "Kinetic",
+      "seed": 7,
+      "source": "synthetic (self-generated)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "image_size": [
+        1280,
+        800
+      ],
+      "mockup": "data/mockups/simple/simple_14_stats_row.png",
+      "ground_truth_html": "data/ground_truth/simple/simple_14_stats_row.html"
+    },
+    {
+      "id": "simple_15_profile_card",
+      "tier": "simple",
+      "slug": "profile_card",
+      "theme": "teal_light",
+      "brand": "Voltix",
+      "seed": 7,
+      "source": "synthetic (self-generated)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "image_size": [
+        1280,
+        800
+      ],
+      "mockup": "data/mockups/simple/simple_15_profile_card.png",
+      "ground_truth_html": "data/ground_truth/simple/simple_15_profile_card.html"
+    },
+    {
+      "id": "medium_16_dashboard",
+      "tier": "medium",
+      "slug": "dashboard",
+      "theme": "teal_light",
+      "brand": "Brightly",
+      "seed": 7,
+      "source": "synthetic (self-generated)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "image_size": [
+        1280,
+        800
+      ],
+      "mockup": "data/mockups/medium/medium_16_dashboard.png",
+      "ground_truth_html": "data/ground_truth/medium/medium_16_dashboard.html"
+    },
+    {
+      "id": "medium_17_blog_post",
+      "tier": "medium",
+      "slug": "blog_post",
+      "theme": "indigo_light",
+      "brand": "Orbit",
+      "seed": 7,
+      "source": "synthetic (self-generated)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "image_size": [
+        1280,
+        875
+      ],
+      "mockup": "data/mockups/medium/medium_17_blog_post.png",
+      "ground_truth_html": "data/ground_truth/medium/medium_17_blog_post.html"
+    },
+    {
+      "id": "medium_18_product_list",
+      "tier": "medium",
+      "slug": "product_list",
+      "theme": "mono_minimal",
+      "brand": "Aurora",
+      "seed": 7,
+      "source": "synthetic (self-generated)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "image_size": [
+        1280,
+        819
+      ],
+      "mockup": "data/mockups/medium/medium_18_product_list.png",
+      "ground_truth_html": "data/ground_truth/medium/medium_18_product_list.html"
+    },
+    {
+      "id": "medium_19_orders_table",
+      "tier": "medium",
+      "slug": "orders_table",
+      "theme": "navy_corp",
+      "brand": "Mosaic",
+      "seed": 7,
+      "source": "synthetic (self-generated)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "image_size": [
+        1280,
+        800
+      ],
+      "mockup": "data/mockups/medium/medium_19_orders_table.png",
+      "ground_truth_html": "data/ground_truth/medium/medium_19_orders_table.html"
+    },
+    {
+      "id": "medium_20_pricing_faq",
+      "tier": "medium",
+      "slug": "pricing_faq",
+      "theme": "emerald_light",
+      "brand": "Pixelwise",
+      "seed": 7,
+      "source": "synthetic (self-generated)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "image_size": [
+        1280,
+        1248
+      ],
+      "mockup": "data/mockups/medium/medium_20_pricing_faq.png",
+      "ground_truth_html": "data/ground_truth/medium/medium_20_pricing_faq.html"
+    },
+    {
+      "id": "medium_21_landing_light",
+      "tier": "medium",
+      "slug": "landing_light",
+      "theme": "mono_minimal",
+      "brand": "Zenith",
+      "seed": 7,
+      "source": "synthetic (self-generated)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "image_size": [
+        1280,
+        1354
+      ],
+      "mockup": "data/mockups/medium/medium_21_landing_light.png",
+      "ground_truth_html": "data/ground_truth/medium/medium_21_landing_light.html"
+    },
+    {
+      "id": "medium_22_analytics_charts",
+      "tier": "medium",
+      "slug": "analytics_charts",
+      "theme": "rose_light",
+      "brand": "Lumen",
+      "seed": 7,
+      "source": "synthetic (self-generated)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "image_size": [
+        1280,
+        800
+      ],
+      "mockup": "data/mockups/medium/medium_22_analytics_charts.png",
+      "ground_truth_html": "data/ground_truth/medium/medium_22_analytics_charts.html"
+    },
+    {
+      "id": "medium_23_kanban_board",
+      "tier": "medium",
+      "slug": "kanban_board",
+      "theme": "emerald_light",
+      "brand": "Quanta",
+      "seed": 7,
+      "source": "synthetic (self-generated)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "image_size": [
+        1280,
+        800
+      ],
+      "mockup": "data/mockups/medium/medium_23_kanban_board.png",
+      "ground_truth_html": "data/ground_truth/medium/medium_23_kanban_board.html"
+    },
+    {
+      "id": "medium_24_settings_tabs",
+      "tier": "medium",
+      "slug": "settings_tabs",
+      "theme": "violet_dark",
+      "brand": "Nimbus",
+      "seed": 7,
+      "source": "synthetic (self-generated)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "image_size": [
+        1280,
+        800
+      ],
+      "mockup": "data/mockups/medium/medium_24_settings_tabs.png",
+      "ground_truth_html": "data/ground_truth/medium/medium_24_settings_tabs.html"
+    },
+    {
+      "id": "medium_25_team_page",
+      "tier": "medium",
+      "slug": "team_page",
+      "theme": "slate_dark",
+      "brand": "Cortex",
+      "seed": 7,
+      "source": "synthetic (self-generated)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "image_size": [
+        1280,
+        929
+      ],
+      "mockup": "data/mockups/medium/medium_25_team_page.png",
+      "ground_truth_html": "data/ground_truth/medium/medium_25_team_page.html"
+    },
+    {
+      "id": "medium_26_faq_footer",
+      "tier": "medium",
+      "slug": "faq_footer",
+      "theme": "orange_light",
+      "brand": "Kinetic",
+      "seed": 7,
+      "source": "synthetic (self-generated)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "image_size": [
+        1280,
+        1054
+      ],
+      "mockup": "data/mockups/medium/medium_26_faq_footer.png",
+      "ground_truth_html": "data/ground_truth/medium/medium_26_faq_footer.html"
+    },
+    {
+      "id": "medium_27_checkout",
+      "tier": "medium",
+      "slug": "checkout",
+      "theme": "navy_corp",
+      "brand": "Voltix",
+      "seed": 7,
+      "source": "synthetic (self-generated)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "image_size": [
+        1280,
+        800
+      ],
+      "mockup": "data/mockups/medium/medium_27_checkout.png",
+      "ground_truth_html": "data/ground_truth/medium/medium_27_checkout.html"
+    },
+    {
+      "id": "medium_28_inbox",
+      "tier": "medium",
+      "slug": "inbox",
+      "theme": "navy_corp",
+      "brand": "Brightly",
+      "seed": 7,
+      "source": "synthetic (self-generated)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "image_size": [
+        1280,
+        800
+      ],
+      "mockup": "data/mockups/medium/medium_28_inbox.png",
+      "ground_truth_html": "data/ground_truth/medium/medium_28_inbox.html"
+    },
+    {
+      "id": "medium_29_docs_page",
+      "tier": "medium",
+      "slug": "docs_page",
+      "theme": "mono_minimal",
+      "brand": "Orbit",
+      "seed": 7,
+      "source": "synthetic (self-generated)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "image_size": [
+        1280,
+        800
+      ],
+      "mockup": "data/mockups/medium/medium_29_docs_page.png",
+      "ground_truth_html": "data/ground_truth/medium/medium_29_docs_page.html"
+    },
+    {
+      "id": "medium_30_schedule",
+      "tier": "medium",
+      "slug": "schedule",
+      "theme": "orange_light",
+      "brand": "Aurora",
+      "seed": 7,
+      "source": "synthetic (self-generated)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "image_size": [
+        1280,
+        800
+      ],
+      "mockup": "data/mockups/medium/medium_30_schedule.png",
+      "ground_truth_html": "data/ground_truth/medium/medium_30_schedule.html"
+    },
+    {
+      "id": "medium_31_course_catalog",
+      "tier": "medium",
+      "slug": "course_catalog",
+      "theme": "teal_light",
+      "brand": "Mosaic",
+      "seed": 7,
+      "source": "synthetic (self-generated)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "image_size": [
+        1280,
+        802
+      ],
+      "mockup": "data/mockups/medium/medium_31_course_catalog.png",
+      "ground_truth_html": "data/ground_truth/medium/medium_31_course_catalog.html"
+    },
+    {
+      "id": "medium_32_job_board",
+      "tier": "medium",
+      "slug": "job_board",
+      "theme": "violet_dark",
+      "brand": "Pixelwise",
+      "seed": 7,
+      "source": "synthetic (self-generated)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "image_size": [
+        1280,
+        928
+      ],
+      "mockup": "data/mockups/medium/medium_32_job_board.png",
+      "ground_truth_html": "data/ground_truth/medium/medium_32_job_board.html"
+    },
+    {
+      "id": "medium_33_recipe",
+      "tier": "medium",
+      "slug": "recipe",
+      "theme": "violet_dark",
+      "brand": "Zenith",
+      "seed": 7,
+      "source": "synthetic (self-generated)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "image_size": [
+        1280,
+        972
+      ],
+      "mockup": "data/mockups/medium/medium_33_recipe.png",
+      "ground_truth_html": "data/ground_truth/medium/medium_33_recipe.html"
+    },
+    {
+      "id": "medium_34_music_player",
+      "tier": "medium",
+      "slug": "music_player",
+      "theme": "slate_dark",
+      "brand": "Lumen",
+      "seed": 7,
+      "source": "synthetic (self-generated)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "image_size": [
+        1280,
+        800
+      ],
+      "mockup": "data/mockups/medium/medium_34_music_player.png",
+      "ground_truth_html": "data/ground_truth/medium/medium_34_music_player.html"
+    },
+    {
+      "id": "medium_35_blog_list",
+      "tier": "medium",
+      "slug": "blog_list",
+      "theme": "slate_dark",
+      "brand": "Quanta",
+      "seed": 7,
+      "source": "synthetic (self-generated)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "image_size": [
+        1280,
+        800
+      ],
+      "mockup": "data/mockups/medium/medium_35_blog_list.png",
+      "ground_truth_html": "data/ground_truth/medium/medium_35_blog_list.html"
+    },
+    {
+      "id": "complex_36_saas_landing",
+      "tier": "complex",
+      "slug": "saas_landing",
+      "theme": "indigo_light",
+      "brand": "Nimbus",
+      "seed": 7,
+      "source": "synthetic (self-generated)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "image_size": [
+        1280,
+        3134
+      ],
+      "mockup": "data/mockups/complex/complex_36_saas_landing.png",
+      "ground_truth_html": "data/ground_truth/complex/complex_36_saas_landing.html"
+    },
+    {
+      "id": "complex_37_admin_table",
+      "tier": "complex",
+      "slug": "admin_table",
+      "theme": "rose_light",
+      "brand": "Cortex",
+      "seed": 7,
+      "source": "synthetic (self-generated)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "image_size": [
+        1280,
+        1138
+      ],
+      "mockup": "data/mockups/complex/complex_37_admin_table.png",
+      "ground_truth_html": "data/ground_truth/complex/complex_37_admin_table.html"
+    },
+    {
+      "id": "complex_38_ecommerce_home",
+      "tier": "complex",
+      "slug": "ecommerce_home",
+      "theme": "orange_light",
+      "brand": "Kinetic",
+      "seed": 7,
+      "source": "synthetic (self-generated)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "image_size": [
+        1280,
+        1993
+      ],
+      "mockup": "data/mockups/complex/complex_38_ecommerce_home.png",
+      "ground_truth_html": "data/ground_truth/complex/complex_38_ecommerce_home.html"
+    },
+    {
+      "id": "complex_39_finance_dashboard",
+      "tier": "complex",
+      "slug": "finance_dashboard",
+      "theme": "slate_dark",
+      "brand": "Voltix",
+      "seed": 7,
+      "source": "synthetic (self-generated)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "image_size": [
+        1280,
+        1155
+      ],
+      "mockup": "data/mockups/complex/complex_39_finance_dashboard.png",
+      "ground_truth_html": "data/ground_truth/complex/complex_39_finance_dashboard.html"
+    },
+    {
+      "id": "complex_40_calendar_view",
+      "tier": "complex",
+      "slug": "calendar_view",
+      "theme": "amber_serif",
+      "brand": "Brightly",
+      "seed": 7,
+      "source": "synthetic (self-generated)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "image_size": [
+        1280,
+        800
+      ],
+      "mockup": "data/mockups/complex/complex_40_calendar_view.png",
+      "ground_truth_html": "data/ground_truth/complex/complex_40_calendar_view.html"
+    },
+    {
+      "id": "complex_41_social_feed",
+      "tier": "complex",
+      "slug": "social_feed",
+      "theme": "slate_dark",
+      "brand": "Orbit",
+      "seed": 7,
+      "source": "synthetic (self-generated)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "image_size": [
+        1280,
+        941
+      ],
+      "mockup": "data/mockups/complex/complex_41_social_feed.png",
+      "ground_truth_html": "data/ground_truth/complex/complex_41_social_feed.html"
+    },
+    {
+      "id": "complex_42_kanban_large",
+      "tier": "complex",
+      "slug": "kanban_large",
+      "theme": "orange_light",
+      "brand": "Aurora",
+      "seed": 7,
+      "source": "synthetic (self-generated)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "image_size": [
+        1280,
+        800
+      ],
+      "mockup": "data/mockups/complex/complex_42_kanban_large.png",
+      "ground_truth_html": "data/ground_truth/complex/complex_42_kanban_large.html"
+    },
+    {
+      "id": "complex_43_news_portal",
+      "tier": "complex",
+      "slug": "news_portal",
+      "theme": "indigo_light",
+      "brand": "Mosaic",
+      "seed": 7,
+      "source": "synthetic (self-generated)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "image_size": [
+        1280,
+        1134
+      ],
+      "mockup": "data/mockups/complex/complex_43_news_portal.png",
+      "ground_truth_html": "data/ground_truth/complex/complex_43_news_portal.html"
+    },
+    {
+      "id": "complex_44_travel_booking",
+      "tier": "complex",
+      "slug": "travel_booking",
+      "theme": "mono_minimal",
+      "brand": "Pixelwise",
+      "seed": 7,
+      "source": "synthetic (self-generated)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "image_size": [
+        1280,
+        1677
+      ],
+      "mockup": "data/mockups/complex/complex_44_travel_booking.png",
+      "ground_truth_html": "data/ground_truth/complex/complex_44_travel_booking.html"
+    },
+    {
+      "id": "complex_45_real_estate",
+      "tier": "complex",
+      "slug": "real_estate",
+      "theme": "mono_minimal",
+      "brand": "Zenith",
+      "seed": 7,
+      "source": "synthetic (self-generated)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "image_size": [
+        1280,
+        1074
+      ],
+      "mockup": "data/mockups/complex/complex_45_real_estate.png",
+      "ground_truth_html": "data/ground_truth/complex/complex_45_real_estate.html"
+    },
+    {
+      "id": "complex_46_crm_table",
+      "tier": "complex",
+      "slug": "crm_table",
+      "theme": "teal_light",
+      "brand": "Lumen",
+      "seed": 7,
+      "source": "synthetic (self-generated)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "image_size": [
+        1280,
+        886
+      ],
+      "mockup": "data/mockups/complex/complex_46_crm_table.png",
+      "ground_truth_html": "data/ground_truth/complex/complex_46_crm_table.html"
+    },
+    {
+      "id": "complex_47_lms_course",
+      "tier": "complex",
+      "slug": "lms_course",
+      "theme": "emerald_light",
+      "brand": "Quanta",
+      "seed": 7,
+      "source": "synthetic (self-generated)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "image_size": [
+        1280,
+        1200
+      ],
+      "mockup": "data/mockups/complex/complex_47_lms_course.png",
+      "ground_truth_html": "data/ground_truth/complex/complex_47_lms_course.html"
+    },
+    {
+      "id": "complex_48_portfolio_long",
+      "tier": "complex",
+      "slug": "portfolio_long",
+      "theme": "orange_light",
+      "brand": "Nimbus",
+      "seed": 7,
+      "source": "synthetic (self-generated)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "image_size": [
+        1280,
+        2012
+      ],
+      "mockup": "data/mockups/complex/complex_48_portfolio_long.png",
+      "ground_truth_html": "data/ground_truth/complex/complex_48_portfolio_long.html"
+    },
+    {
+      "id": "complex_49_startup_all",
+      "tier": "complex",
+      "slug": "startup_all",
+      "theme": "orange_light",
+      "brand": "Cortex",
+      "seed": 7,
+      "source": "synthetic (self-generated)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "image_size": [
+        1280,
+        2299
+      ],
+      "mockup": "data/mockups/complex/complex_49_startup_all.png",
+      "ground_truth_html": "data/ground_truth/complex/complex_49_startup_all.html"
+    },
+    {
+      "id": "complex_50_analytics_dense",
+      "tier": "complex",
+      "slug": "analytics_dense",
+      "theme": "violet_dark",
+      "brand": "Kinetic",
+      "seed": 7,
+      "source": "synthetic (self-generated)",
+      "viewport": [
+        1280,
+        800
+      ],
+      "image_size": [
+        1280,
+        1632
+      ],
+      "mockup": "data/mockups/complex/complex_50_analytics_dense.png",
+      "ground_truth_html": "data/ground_truth/complex/complex_50_analytics_dense.html"
+    }
+  ]
+}

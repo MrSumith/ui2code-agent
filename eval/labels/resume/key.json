@@ -1,0 +1,688 @@
+{
+  "01": {
+    "sample": "medium_26_faq_footer",
+    "tier": "medium",
+    "iteration": 0,
+    "judge": {
+      "layout": 7,
+      "spacing": 7,
+      "color": 7,
+      "typography": 5,
+      "content": 7,
+      "overall": 6,
+      "parity": false,
+      "fixes": [
+        "Question headings are bold and heavier in the candidate; target uses a semibold (~600) weight at about 15px, so reduce weight and check size.",
+        "Answer text is slightly larger than target (~16px in candidate vs ~15px target); set answer body font-size to about 15px.",
+        "Page title 'Frequently asked questions' is too large and too bold; target is about 32px semibold, reduce to ~32px with weight ~600.",
+        "Footer column headings (Product, Company, Support) are bold in candidate; target uses a lighter weight with more muted color, around 13px semibold.",
+        "Footer copyright is left-shifted and starts at x~528 in candidate vs x~537 in target; add ~9px left indent to the copyright line and reduce its size slightly.",
+        "Nav links are slightly spaced wider/offset: 'Product' starts at x~485 vs 486 and logo is slightly larger (target ~20px wide text ends at x~106, candidate at x~110); reduce logo font-size to about 20px."
+      ]
+    },
+    "ssim": 0.6505
+  },
+  "02": {
+    "sample": "medium_21_landing_light",
+    "tier": "medium",
+    "iteration": 1,
+    "judge": {
+      "layout": 7,
+      "spacing": 6,
+      "color": 7,
+      "typography": 4,
+      "content": 9,
+      "overall": 6,
+      "parity": false,
+      "fixes": [
+        "Body and headline font is a different monospace face (looks like Courier-style serif with thick strokes); target uses a plainer monospace (Liberation Mono/Courier New-like, lighter weight). Switch the font-family to match the target's face and weight.",
+        "Hero subtitle and section subtitle color is bluish-grey in candidate; target uses a neutral grey (around #6b6b6b). Set the muted text color to that neutral grey.",
+        "Hero subtitle sits ~2px lower than target (y\u2248245 vs 243); reduce top offset slightly or adjust line-height.",
+        "Feature card body text wraps differently: target breaks 'Dashboards that update as your / data changes.' while candidate fits 'data' on the first line; card text is slightly narrower or has a larger font-size/letter-spacing mismatch. Reduce card text width or font-size to match target wrapping.",
+        "Footer tagline and footer links are slightly larger/wider than target; footer copyright is centered at x\u2248640 in target but text is wider in candidate. Reduce footer body font-size to ~14px and match target letter spacing.",
+        "Footer column headings (Product, Company, Support) are rendered bolder/darker than target; use the lighter heading weight and ensure text color matches the target dark grey."
+      ]
+    },
+    "ssim": 0.7929
+  },
+  "03": {
+    "sample": "complex_50_analytics_dense",
+    "tier": "complex",
+    "iteration": 0,
+    "judge": {
+      "layout": 4,
+      "spacing": 4,
+      "color": 6,
+      "typography": 5,
+      "content": 3,
+      "overall": 4,
+      "parity": false,
+      "fixes": [
+        "'Top accounts' heading is misplaced: it sits at y\u2248107 directly under the subtitle instead of inside the card header at y\u2248107 with x\u2248297 aligned to the card's inner padding; move it into the table card above the header row.",
+        "Table header row (ID, ACCOUNT, PLAN, MRR, STATUS) is rendered at y\u2248166 over the tab divider; it must sit inside the Top accounts card below the title, around y\u2248167 within the card, with the card header row spacing restored.",
+        "Top accounts card is missing its title row and table header: the card should span from y\u224869 with title at y\u2248107 and column headers at y\u2248167, leaving the Export button at the top-right aligned with the title.",
+        "Top-level page gaps: the title 'Performance report' is ~8px too high (target baseline y\u224851 vs candidate y\u224848), and the sidebar nav items are ~3px too high (Dashboard at y\u224898 in target vs y\u224896 in candidate); increase top padding by ~3px.",
+        "Stat card value '$64.8k' and '30,830' use a slightly larger/wider font than target; target value text is ~28px bold at x=301 and width ~92px for '$64.8k'; reduce to match the target scale.",
+        "Bar chart x-axis labels and bar layouts are slightly off: target bar chart labels are at y\u2248599 and spread with Mon at x\u2248325, while candidate labels sit at y\u2248598 and the Signups labels are wider; set chart label font to ~11px and align bars to the target spacing. Table body text should be ~13px regular and the status pills should use the target's bolder, slightly larger size."
+      ]
+    },
+    "ssim": 0.8957
+  },
+  "04": {
+    "sample": "medium_30_schedule",
+    "tier": "medium",
+    "iteration": 1,
+    "judge": {
+      "layout": 8,
+      "spacing": 8,
+      "color": 9,
+      "typography": 6,
+      "content": 10,
+      "overall": 8,
+      "parity": false,
+      "fixes": [
+        "Time labels (e.g. 9:00 AM) are regular weight in the candidate; target shows them bold (about 600-700) with the same orange color. Set font-weight to 600-700.",
+        "Time label font size looks slightly smaller in the candidate; target is about 15-16px.",
+        "Page title 'Conference schedule' is ~4px higher in the candidate; target baseline sits near y=143, so add about 4px top offset or adjust header/title margin.",
+        "Header 'Aurora' logo and nav text sit about 2px lower in the candidate; align vertically with the target at y=40 and y=39.",
+        "Speaker/duration meta line is ~7px higher than target (target y=253, candidate y=252); increase the gap between title and meta by about 1-2px.",
+        "Typeface renders as Arial/Helvetica-like in the candidate while target uses a slightly wider system sans; check the font-family stack and letter spacing of headings."
+      ]
+    },
+    "ssim": 0.8766
+  },
+  "05": {
+    "sample": "medium_16_dashboard",
+    "tier": "medium",
+    "iteration": 0,
+    "judge": {
+      "layout": 8,
+      "spacing": 7,
+      "color": 8,
+      "typography": 6,
+      "content": 10,
+      "overall": 7,
+      "parity": false,
+      "fixes": [
+        "Page title 'Dashboard' is ~4px too low and slightly too large in the candidate; target cap height and baseline sit at y\u224851 with a bolder, tighter weight.",
+        "Brand 'Brightly' is larger/heavier in candidate than target (target ~20px bold at y\u224839); reduce font size to ~20px and align baseline to y\u224839.",
+        "Sidebar nav items sit ~3-4px lower in candidate and are slightly larger; target item text ~15px at y\u224898, 143, 188, 233, 278, 323 (45px pitch).",
+        "Stat card values are ~3px too high and slightly lighter/smaller; target value text ~30px bold at y\u2248189 with more space below the label.",
+        "Bar chart: target bars are 1-2px shorter/shifted and day labels sit lower (y\u2248531) with a slightly smaller font; chart title 'Weekly revenue' is ~8px too high in candidate (target y\u2248316).",
+        "Top products list rows are ~7px too high in candidate and the product labels/prices use a slightly larger font; target row centers at y\u2248355, 394, 432, 471 (\u224839px pitch), and the card title should be at y\u2248316 in a dark teal, not near-black."
+      ]
+    },
+    "ssim": 0.8518
+  },
+  "06": {
+    "sample": "complex_46_crm_table",
+    "tier": "complex",
+    "iteration": 2,
+    "judge": {
+      "layout": 8,
+      "spacing": 7,
+      "color": 7,
+      "typography": 6,
+      "content": 10,
+      "overall": 7,
+      "parity": false,
+      "fixes": [
+        "Table body text is rendered in a darker, heavier-looking sans (near #1f2d2d); target uses a lighter teal-tinted dark green (~#1d4d4a) at regular weight, slightly smaller (~14px).",
+        "Table header labels are slightly larger/darker than target; target uses ~11-12px uppercase, letter-spacing ~0.5px, color ~#5a6e6b.",
+        "Row dividers in candidate are teal and bright on every row; target uses light grey (~#e2e8e8) row borders with alternating zebra fills only.",
+        "Status pills are fully rounded and slightly larger in candidate; target pills are tighter with ~4px radius and ~11px bold text.",
+        "Table column widths differ: target Company column starts at x\u2248523 and Role at x\u2248682 with Value at x\u2248935 and Status at x\u22481071; candidate Role/Value/Status sit at 682/935/1071 but header row is ~4px higher; align header baseline to target y\u2248222.",
+        "Page title 'Contacts' is slightly heavier/larger in candidate; target title is ~28px weight 600 in dark teal (#0b4f4a) and sits about 2px lower."
+      ]
+    },
+    "ssim": 0.5453
+  },
+  "07": {
+    "sample": "complex_36_saas_landing",
+    "tier": "complex",
+    "iteration": 2,
+    "judge": {
+      "layout": 5,
+      "spacing": 5,
+      "color": 7,
+      "typography": 6,
+      "content": 8,
+      "overall": 5,
+      "parity": false,
+      "fixes": [
+        "'Simple, transparent pricing' heading is overlapped by the Pro pricing card: the Loved-by-teams section has ~100px extra vertical space above it in the candidate, and the pricing title sits at y~675 instead of ~577; remove the extra bottom padding of the testimonials section and reduce the gap above the pricing heading by ~100px.",
+        "Hero title is slightly larger/wider in the candidate (spans ~293-987px vs target ~288-992px in a narrower, heavier face); target title looks like ~48px bold with tighter letter spacing, but the candidate is slightly smaller; match font-size and letter-spacing.",
+        "Section headings ('Everything you need', 'Loved by teams everywhere') render in a slightly smaller size in the candidate; target is ~32px bold, so set heading font-size to about 32px.",
+        "Ghost buttons 'Choose Starter' and 'Choose Business' should be bold, with text color #4f46e5 and weight 600, matching the target's label weight.",
+        "Footer is misaligned: target footer left edge is at x=104 with column headings at x=527/753/980 and bold dark headings; candidate headings are slightly different in weight and position, and the footer copyright line sits about 10px lower than in the target.",
+        "Card description and FAQ answer body text in the candidate is slightly darker/heavier than the target's muted slate gray (~#64748b); use that color and regular weight."
+      ]
+    },
+    "ssim": 0.7399
+  },
+  "08": {
+    "sample": "complex_40_calendar_view",
+    "tier": "complex",
+    "iteration": 4,
+    "judge": {
+      "layout": 7,
+      "spacing": 6,
+      "color": 8,
+      "typography": 6,
+      "content": 10,
+      "overall": 7,
+      "parity": false,
+      "fixes": [
+        "Page title 'March 2025' is larger in target (~30px bold-ish serif heading at y\u224851); candidate title is smaller/lighter (~24px) and sits ~12px higher; set title font-size to ~30px, weight 600 and top offset so baseline matches y\u224860.",
+        "Sidebar brand 'Brightly' is ~20px in target at y\u224839 with a tighter, bolder look; candidate is larger-looking and set in a different weight; reduce to ~20px bold at top ~39px.",
+        "Sidebar nav items in target are spaced 45px apart (Dashboard y\u224898, Projects y\u2248143, Analytics y\u2248188); candidate items are ~45px apart but shifted up ~7px; add ~7px top offset to nav list and increase nav item font to ~16px.",
+        "Tab row sits ~20px higher in candidate than target (target tabs y\u2248142, underline at y\u2248165); candidate tabs at y\u2248142 but underline at y\u2248164 with extra indicator block; align underline to the 1px divider at y\u2248165 and remove the extra 2px-tall active bar offset.",
+        "Calendar event chips in target are inset with ~6px horizontal padding from cell edges and are shorter (~20px tall, text ~11px); candidate chips are wider, flush to cell padding and have tighter gaps; set chip height ~20px, gap ~4px, font-size ~11px.",
+        "Calendar cell background in target is a warm uniform yellow-cream with the day-number text rendered in a serif gray; candidate cell backgrounds appear whiter (#fffdf3-ish) and borders are thinner gray-yellow; set cell background to match page tone and border 1px solid #fde68a-ish, and day-number color to ~#777."
+      ]
+    },
+    "ssim": 0.9001
+  },
+  "09": {
+    "sample": "simple_11_settings_toggles",
+    "tier": "simple",
+    "iteration": 3,
+    "judge": {
+      "layout": 8,
+      "spacing": 7,
+      "color": 8,
+      "typography": 6,
+      "content": 10,
+      "overall": 7,
+      "parity": false,
+      "fixes": [
+        "Page title 'Notification settings' is larger and wider in the candidate (ends near x=596 vs x=580); target is about 28-29px bold serif, so reduce font-size by roughly 1-2px.",
+        "Subtitle 'Choose what you want to be notified about.' is wider in the candidate (ends x=603 vs x=585); target is about 15px serif, so reduce to about 14-15px and match its colour to the muted slate used in the target.",
+        "Row titles and descriptions are slightly larger in the candidate; target title is about 15px bold and description about 13px, with descriptions in a lighter slate grey.",
+        "Row title and description text sit about 1px higher in the candidate; align vertical padding so rows match the target divider positions (y=222, 296, 370, 445).",
+        "Toggle knobs are slightly differently proportioned; target toggles are about 44x24px with a 20px knob, and the candidate toggles sit about 1px higher than target."
+      ]
+    },
+    "ssim": 0.8989
+  },
+  "10": {
+    "sample": "simple_01_login",
+    "tier": "simple",
+    "iteration": 2,
+    "judge": {
+      "layout": 9,
+      "spacing": 8,
+      "color": 7,
+      "typography": 6,
+      "content": 10,
+      "overall": 8,
+      "parity": false,
+      "fixes": [
+        "Card heading 'Welcome back' renders slightly wider and heavier than target; target is about 28px bold with a narrower face, so reduce font-size/weight to match (text ends at x\u2248635 in target vs x\u2248631 here, but candidate glyphs look heavier).",
+        "Nav links 'Home' and 'Help' are darker and slightly bolder than target; use a muted gray (~#6b6b6b) at regular weight.",
+        "Input fields have a slightly whiter/greyer fill than target; target input background is a warm cream tint (~#fff8f0) with a light orange border (~#fde3b8).",
+        "Card border appears lighter and less warm than target; use a light peach border (~#fde3b8) on the card.",
+        "Body text (subtitle, helper line, field values) renders with a slightly different font rendering/weight; match target font weight (regular 400) and color (~#6b6b6b for muted text).",
+        "Vertical positions are off by about 1px for the subtitle and Sign-up helper line; align line-heights to the target."
+      ]
+    },
+    "ssim": 0.9084
+  },
+  "11": {
+    "sample": "medium_16_dashboard",
+    "tier": "medium",
+    "iteration": 3,
+    "judge": {
+      "layout": 9,
+      "spacing": 8,
+      "color": 8,
+      "typography": 7,
+      "content": 10,
+      "overall": 8,
+      "parity": false,
+      "fixes": [
+        "Sidebar brand 'Brightly' and nav items sit ~2-3px lower than target; move up slightly (brand baseline near y=38, Dashboard item centered at y=98).",
+        "Top products item names look regular weight/slightly lighter; target uses medium weight (~500) in a teal-dark color for product names.",
+        "Stat card values (e.g. $60.3k) render slightly smaller/less bold than target; target looks ~36px bold with tighter letter spacing.",
+        "Page title 'Dashboard' appears slightly bolder/larger than target; target is ~28px weight 700 with color #0f4f4a-like dark teal.",
+        "Sidebar nav items are spaced ~45px apart in candidate vs 45px in target but shifted down ~1px; align vertically to y=98, 143, 188, 233, 278, 323.",
+        "Card and panel borders are a more saturated mint than target; use a lighter teal border (about #ccf5ef) and keep the 1px width."
+      ]
+    },
+    "ssim": 0.9053
+  },
+  "12": {
+    "sample": "complex_40_calendar_view",
+    "tier": "complex",
+    "iteration": 2,
+    "judge": {
+      "layout": 8,
+      "spacing": 7,
+      "color": 7,
+      "typography": 6,
+      "content": 10,
+      "overall": 7,
+      "parity": false,
+      "fixes": [
+        "Page title 'March 2025' is ~20px too low and too large/bold in candidate; target title baseline sits at y\u224851 with a lighter weight, so reduce top offset and font size to about 26px with normal weight.",
+        "Tab row sits ~10px higher in candidate (text at y\u2248142 vs 142 target but underline at y\u2248164 vs 165); align the tab bar divider and active underline to match target spacing.",
+        "Sidebar brand 'Brightly' and nav items are slightly smaller and shifted up ~3px; target brand is ~22px bold at y\u224839 and nav items ~15px at y\u224898, 143, 188, 233, 278, 323.",
+        "Calendar cells in target use a more saturated yellow border (#fde68a-like) and white/cream cell backgrounds; candidate cell borders look grayer, so set cell border color to a warm yellow and cell background to match.",
+        "Event pills in candidate have rounded corners and smaller text; target pills are square-cornered with about 11px serif text, so set border-radius to 0 and font-size to about 11px.",
+        "Day-number text in candidate is slightly larger and grey; target day numbers are ~12px serif in a lighter grey, so reduce font-size and lighten color."
+      ]
+    },
+    "ssim": 0.9102
+  },
+  "13": {
+    "sample": "simple_15_profile_card",
+    "tier": "simple",
+    "iteration": 0,
+    "judge": {
+      "layout": 8,
+      "spacing": 7,
+      "color": 8,
+      "typography": 6,
+      "content": 10,
+      "overall": 8,
+      "parity": false,
+      "fixes": [
+        "Card is ~2px wider and ~18px taller in candidate (right edge ~827 vs 829, bottom ~569 vs 571); target card spans x 450-830, y 188-572, so set width ~378px and height ~384px.",
+        "Card border in target is a more saturated light teal (~#a8ece8) and slightly more visible; candidate border is paler, use ~#b2efef at 1px.",
+        "Corner radius of the card looks slightly larger in target (~10-12px); candidate looks ~6px. Set border-radius to about 12px.",
+        "Name 'Alex Morgan' is slightly smaller/narrower in candidate (spans ~573-705 vs 573-707); target is a bit bolder/larger, use ~22px bold with slightly wider letter-spacing.",
+        "Stat labels and numbers are smaller in candidate; target numbers ~15px bold and labels ~13px, with the stat row sitting ~2px lower (numbers at y=450, labels at y=474).",
+        "Follow button text in target is less heavy and slightly smaller (~14px semibold); candidate text looks bolder and larger, and the tag chips' text is slightly larger in target than in candidate."
+      ]
+    },
+    "ssim": 0.7857
+  },
+  "14": {
+    "sample": "simple_11_settings_toggles",
+    "tier": "simple",
+    "iteration": 0,
+    "judge": {
+      "layout": 4,
+      "spacing": 3,
+      "color": 7,
+      "typography": 3,
+      "content": 9,
+      "overall": 4,
+      "parity": false,
+      "fixes": [
+        "Row layout broken: each setting row should be a flex row with label block on the left and toggle vertically centered on the right; currently the toggles sit above the labels and the divider lines cut through the description text.",
+        "Row dividers are placed under the descriptions; they should sit ~16px below each row's content (e.g. one at y\u2248222, 296, 370, 445) with consistent row height of ~74px.",
+        "Heading and body font family is a different serif (looks like Georgia-like); target uses a Times-style serif (e.g. 'Times New Roman', serif). Heading in target is also lighter/smaller: ~32px bold, not the wider face shown.",
+        "Setting titles and descriptions are too large/wide in the candidate; target title is ~15px bold Times-style and description ~13px regular in muted slate (#64748b-ish).",
+        "Subtitle 'Choose what you want...' is ~16px in target with a slate-navy color; candidate is smaller and set in a different face.",
+        "Card padding is off: the first row begins at about y=170 in target with 24px horizontal inset (text starts at x\u2248349); candidate text starts at the same x but vertical spacing is compressed, so the card height ends at ~470 vs target ~470 only by coincidence\u2014re-check row padding."
+      ]
+    },
+    "ssim": 0.7781
+  },
+  "15": {
+    "sample": "medium_26_faq_footer",
+    "tier": "medium",
+    "iteration": 1,
+    "judge": {
+      "layout": 8,
+      "spacing": 8,
+      "color": 7,
+      "typography": 6,
+      "content": 9,
+      "overall": 8,
+      "parity": false,
+      "fixes": [
+        "FAQ question labels are rendered too bold/condensed and slightly small; target looks like ~15px semibold with wider letterforms, so set font-size ~15px and weight 600 with matching font family.",
+        "Answer body text is slightly larger and darker than target; target is ~14px in a lighter grey (~#6b6560), so reduce to 14px and lighten color.",
+        "Footer link and footer tagline text appear larger and darker than target; target is ~14px grey, so reduce font-size to ~14px and lighten color.",
+        "Footer column headings (Product, Company, Support) are rendered at a different weight and sit ~2px lower; match target's ~13px semibold and vertical position.",
+        "Subtitle 'Quick answers to common questions.' is slightly wider/larger than target; target is ~16px with a lighter grey, so reduce size slightly.",
+        "Nav links are ~2px offset horizontally (Product starts at x\u2248486 vs target 486 but spacing differs); tighten gap between nav items to ~28px to match target positions (Pricing at 562, About at 632, Contact at 697)."
+      ]
+    },
+    "ssim": 0.8117
+  },
+  "16": {
+    "sample": "medium_30_schedule",
+    "tier": "medium",
+    "iteration": 2,
+    "judge": {
+      "layout": 9,
+      "spacing": 8,
+      "color": 9,
+      "typography": 7,
+      "content": 10,
+      "overall": 8,
+      "parity": false,
+      "fixes": [
+        "Time labels (e.g. 9:00 AM) are rendered bold/condensed; target uses a medium-weight, slightly wider sans at ~15px, so reduce font-weight to 600 and increase size slightly.",
+        "Page title 'Conference schedule' sits ~6px higher than target and is slightly heavier/larger; target baseline is near y=143, use ~28px font-size with 700 weight and adjust top margin.",
+        "Logo 'Aurora' and nav links sit ~3px higher than target; vertically center them in the 80px header (target logo at y\u224840).",
+        "Speaker/meta lines ('Noah Kim \u00b7 33 min') are ~2px higher than target (target y\u2248253); add ~4px top spacing between title and meta line.",
+        "Card titles are slightly heavier than target; use font-weight 600 rather than 700 and keep size ~17px.",
+        "Header border and card borders look fine; keep card left padding so time column starts at x\u2248129 (currently \u2248129, ok) and card height ~100px."
+      ]
+    },
+    "ssim": 0.8821
+  },
+  "17": {
+    "sample": "medium_16_dashboard",
+    "tier": "medium",
+    "iteration": 2,
+    "judge": {
+      "layout": 9,
+      "spacing": 8,
+      "color": 9,
+      "typography": 7,
+      "content": 10,
+      "overall": 8,
+      "parity": false,
+      "fixes": [
+        "Heading 'Dashboard' and 'Brightly' appear ~2px lower in candidate; move up to match target baseline (y\u224851 vs 53).",
+        "Sidebar nav items sit ~2px lower in candidate (Projects at y\u2248144 vs 143); tighten top offset by ~2px and keep 45px item pitch.",
+        "Stat values (e.g. $60.3k) render in a heavier/wider sans than target; use a slightly narrower, bolder font matching target glyph widths, size about 32px.",
+        "Top products rows are ~2px lower and text is slightly larger/regular weight; target row labels are about 16px medium weight with rows at y\u2248355, 394, 432, 471.",
+        "Chart x-axis labels (Mon\u2026Sun) are slightly smaller in candidate; target label size about 12px with y\u2248531.",
+        "Card borders and sidebar item radius look slightly different; target sidebar active pill has a more rounded, lighter treatment and cards have a subtle 1px light-teal border."
+      ]
+    },
+    "ssim": 0.8783
+  },
+  "18": {
+    "sample": "medium_21_landing_light",
+    "tier": "medium",
+    "iteration": 0,
+    "judge": {
+      "layout": 1,
+      "spacing": 1,
+      "color": 3,
+      "typography": 3,
+      "content": 2,
+      "overall": 1,
+      "parity": false,
+      "fixes": [
+        "The dark CTA block is positioned at the top of the page (overlapping nav and hero) instead of after the feature cards; it should sit in normal flow below the cards at roughly y=890 in the target.",
+        "The hero section (heading 'Grow without the guesswork', subtitle, and 'Start free trial'/'Learn more' buttons) is hidden/covered; restore it at its original position below the nav.",
+        "The 'Why teams choose us' section header and the three feature cards (F, S, R) are missing entirely; restore them between the hero and the CTA block.",
+        "Footer column headings (Product, Company, Support) should be bold sans-like monospace at ~13px with consistent weight; they render larger and heavier than target and the footer copyright is centered at x=640 in target but shifted in candidate.",
+        "Page height is too short: the candidate ends around y=900 with empty space below the footer, while the target footer ends near y=455; remove extra blank area and fix the footer's vertical layout.",
+        "Body text colors look slightly darker/different and the footer link spacing is ~1-2px off; match muted gray (#6b7280-ish) for secondary text and 26px row spacing for footer links."
+      ]
+    },
+    "ssim": 0.2204
+  },
+  "19": {
+    "sample": "complex_50_analytics_dense",
+    "tier": "complex",
+    "iteration": 2,
+    "judge": {
+      "layout": 8,
+      "spacing": 7,
+      "color": 8,
+      "typography": 6,
+      "content": 10,
+      "overall": 8,
+      "parity": false,
+      "fixes": [
+        "Chart axis labels (Mon/Tue..., Jan/Feb...) are ~10px in the candidate but ~13px in the target; increase font-size to about 13px and bring them to the target's baseline (~598px).",
+        "Chart card titles and stat cards are slightly larger/heavier in the candidate; the target titles are ~18px semibold with the stat labels ~13px. Reduce the stat value weight/size slightly (target $64.8k ~30px bold) and check title sizes.",
+        "Stat cards: the candidate text sits ~3-4px higher and ~5px further left (label x=301 vs target x=301 but values start at 301 with label at y=223 vs 224); align internal padding to 24px top, text baseline ~1px lower.",
+        "Page title 'Performance report' is ~4px higher in the candidate (y\u224852 vs 51 center) and heavier; target is ~26px bold with a slightly lighter weight; match font-size and top offset.",
+        "Sidebar brand 'Kinetic' and nav items sit ~3px higher than target (Dashboard y\u224898 vs 98 but Kinetic y\u224839 vs 38); the nav item font looks slightly smaller\u2014target is ~15px.",
+        "Table text and badges in the candidate are slightly smaller and tighter (badge text ~11px vs ~12px in target); the table column header and ID text should use ~13px font with matching letter spacing, and the 'Top accounts' title should be ~18px semibold."
+      ]
+    },
+    "ssim": 0.9008
+  },
+  "20": {
+    "sample": "medium_35_blog_list",
+    "tier": "medium",
+    "iteration": 0,
+    "judge": {
+      "layout": 8,
+      "spacing": 7,
+      "color": 8,
+      "typography": 6,
+      "content": 10,
+      "overall": 8,
+      "parity": false,
+      "fixes": [
+        "Description and byline text in cards is slightly wider/larger in candidate; target description ends at x~922 for 'forward.' vs ~960 in candidate, so reduce card description font-size to about 14px (from ~15px).",
+        "Card title/heading and page title font appear in a different sans-serif (candidate looks like Arial/Helvetica-like with tighter rendering vs target Liberation/Helvetica); match target font family and weights, e.g. 'Latest articles' ~32px bold.",
+        "Card corner radius looks slightly larger in candidate; target card border radius is about 6px with a 1px border of about #334155.",
+        "Gradient thumbnails in target are slightly shorter in visual stop; target green-to-purple and orange gradients use more saturated end colors (e.g. #58d12a bottom-right on green card, #c026d3 on purple card).",
+        "Subscribe button text in target is white and bolder; candidate text is dark navy. Set button text color to #ffffff, font-weight 600."
+      ]
+    },
+    "ssim": 0.9294
+  },
+  "21": {
+    "sample": "complex_36_saas_landing",
+    "tier": "complex",
+    "iteration": 0,
+    "judge": {
+      "layout": 3,
+      "spacing": 3,
+      "color": 6,
+      "typography": 5,
+      "content": 7,
+      "overall": 3,
+      "parity": false,
+      "fixes": [
+        "Pricing and 'Loved by teams' section overlap: the 'Loved by teams everywhere' heading and 'Simple, transparent pricing' heading are rendered behind the testimonial and pricing cards; give the section headings proper vertical space (remove the ~150px-tall empty gap between the feature grid and testimonials and between testimonials and pricing so headings sit above the cards).",
+        "Section headings are misplaced: 'Loved by teams everywhere' and 'Simple, transparent pricing' titles and subtitles are missing from their positions; restore them above the testimonial and pricing rows.",
+        "Hero title is too wide/large: target is about 'Simple tools for modern teams' spanning x\u2248288\u2013992 (~704px), candidate spans ~308\u2013972 (~664px); increase font-size by about 6% or reduce letter-spacing to match.",
+        "Feature/pricing checkmarks should be the filled check glyph in indigo (#4f46e5-ish), not a thin '\u2713' in grey text; the target uses an SVG check icon colored brand indigo.",
+        "Footer: target footer content is indented to x=104 with a centered-ish column layout and a light border line; candidate footer column headings and links sit at x\u2248527/753/979 with different vertical rhythm, and the footer has extra bottom padding (~90px) below the copyright. Reduce bottom padding and match column x-positions (527, 753, 980) and heading spacing.",
+        "FAQ questions and body text are slightly smaller/lighter than target: question titles should be ~16px bold, answers ~15px in #64748b-ish grey; the FAQ heading should be ~32px and vertical spacing between FAQ items should match target (~85px per item)."
+      ]
+    },
+    "ssim": 0.7642
+  },
+  "22": {
+    "sample": "complex_40_calendar_view",
+    "tier": "complex",
+    "iteration": 0,
+    "judge": {
+      "layout": 6,
+      "spacing": 5,
+      "color": 6,
+      "typography": 5,
+      "content": 9,
+      "overall": 6,
+      "parity": false,
+      "fixes": [
+        "Page title 'March 2025' is too large and too heavy; target is ~28px serif, weight ~600, sitting at y\u224851 (candidate ~40px sans-like bold at y\u224852). Use a serif font family matching the target.",
+        "Sidebar brand 'Brightly' is larger than target; target is ~22px, positioned at y\u224839. Reduce font size and use serif.",
+        "Sidebar nav items are sans-serif and spaced ~45px apart starting y\u2248110; target uses serif ~15px with items at y\u224898, 143, 188, 233, 278, 323 (~45px pitch) and active pill spanning x 16\u2013223, y 124\u2013163. Fix font family and vertical offset.",
+        "Calendar header and grid are shifted down ~6px (header top at y\u2248196 vs target 190); tab row at y\u2248150 vs target 142. Reduce top spacing above tabs by ~8px.",
+        "Day/week/month tab labels use a sans-like font; target uses serif ~15px with the active 'Week' underline in #b45309-ish orange. Match the serif family.",
+        "Event chips are slightly shorter and use tighter radius; target chips are ~20px tall with ~3px radius and ~11px serif text; day numbers in target are ~13px serif at top-left of cell, positioned ~8px from cell left edge."
+      ]
+    },
+    "ssim": 0.4855
+  },
+  "23": {
+    "sample": "simple_11_settings_toggles",
+    "tier": "simple",
+    "iteration": 1,
+    "judge": {
+      "layout": 8,
+      "spacing": 7,
+      "color": 8,
+      "typography": 6,
+      "content": 10,
+      "overall": 7,
+      "parity": false,
+      "fixes": [
+        "Page title 'Notification settings' is larger in the candidate (~ width 273px vs ~256px in target); reduce font-size to about 30px and keep bold serif weight.",
+        "Subtitle 'Choose what you want to be notified about.' is too large and too dark; target is about 15px in a slate gray-navy, candidate is about 16px in near-black.",
+        "Row titles (Email updates, etc.) are slightly larger/bolder in the candidate; target is about 15px bold, navy #0f1f3d-like.",
+        "Row descriptions (Product news and tips, etc.) are slightly larger in the candidate; target is about 13px in muted slate gray (#64748b-like).",
+        "Row dividers sit about 1px lower and rows are ~1px taller in the candidate; keep row padding so divider lines fall at y\u2248222, 296, 370, 445.",
+        "Toggle switches are slightly smaller in the candidate (about 44x24px in target vs ~44x22px); set toggle height to about 24px with the knob inset 3px."
+      ]
+    },
+    "ssim": 0.8375
+  },
+  "24": {
+    "sample": "medium_21_landing_light",
+    "tier": "medium",
+    "iteration": 4,
+    "judge": {
+      "layout": 8,
+      "spacing": 8,
+      "color": 7,
+      "typography": 4,
+      "content": 9,
+      "overall": 7,
+      "parity": false,
+      "fixes": [
+        "Body/UI font is a different monospace (looks like Courier-style with thin strokes and slab serifs); target uses a bolder Liberation Mono/Courier-New-like face. Switch the body font to the target's monospace family, with headings in bold of the same family.",
+        "Headings (hero title, 'Why teams choose us', 'Ready to get started?') render in a heavier, wider slab-style face; target headings are a bold sans-like monospace at the same sizes. Match the font family so glyph shapes and widths line up.",
+        "Hero subtitle and section subtitle text color is lighter/bluer gray in candidate; target uses a neutral gray around #6b6b6b.",
+        "Footer column headings ('Product', 'Company', 'Support') sit about 3px lower and look lighter weight; target shows them bold at roughly y=285.",
+        "Footer top region: the footer background in the target is a light gray (#fafafa) with the divider line at y~231; candidate matches the line but footer text baseline is offset ~4px upward on the logo and columns.",
+        "Card text and button labels are slightly smaller/lighter in candidate; set card description and button label weight to match target (button labels bold, ~13px)."
+      ]
+    },
+    "ssim": 0.8263
+  },
+  "25": {
+    "sample": "medium_21_landing_light",
+    "tier": "medium",
+    "iteration": 2,
+    "judge": {
+      "layout": 8,
+      "spacing": 8,
+      "color": 7,
+      "typography": 4,
+      "content": 9,
+      "overall": 7,
+      "parity": false,
+      "fixes": [
+        "Body/UI font is a different monospace with a slab-like, Courier-style look; target uses a lighter, Liberation Mono/Courier-New-like monospace. Switch the font-family to match the target face across all text.",
+        "Headings (hero title, 'Why teams choose us', 'Ready to get started?', card titles, footer brand) render heavier and wider in the candidate; match the target's bold weight and size (hero title ~48px, section heading ~32px).",
+        "Hero subtitle and section subtitle are rendered in a lighter/darker grey-brown than target; use the target grey (~#6b7280) for muted text.",
+        "Card letter badges (F, S, R) are smaller and lighter in the candidate; target badge letters are larger and in a clearer weight.",
+        "CTA band subtitle 'Start your free trial today...' is wider and bolder in the candidate; target is a regular-weight, narrower line centered at ~478px width.",
+        "Footer column headings (Product, Company, Support) are rendered in a heavier weight; target uses a bold sans-like weight in near-black, and footer link colors should be the muted grey (~#6b7280)."
+      ]
+    },
+    "ssim": 0.8196
+  },
+  "26": {
+    "sample": "complex_46_crm_table",
+    "tier": "complex",
+    "iteration": 1,
+    "judge": {
+      "layout": 8,
+      "spacing": 7,
+      "color": 7,
+      "typography": 5,
+      "content": 10,
+      "overall": 7,
+      "parity": false,
+      "fixes": [
+        "Table body text is rendered in a wider sans (Arial-like) at a larger size; target uses a narrower face at about 14-15px with the dark teal text color (~#134e4a-like), not near-black.",
+        "Table row heights are ~49px in the candidate versus ~49px target but row lines are offset by ~2px down; keep the first data row centered at y=269 and separators at y=293, 342, 391, etc.",
+        "Column x-positions drift: COMPANY should start at x=523, ROLE at x=682, VALUE at x=935, STATUS at x=1071; candidate spreads columns wider on CONTACT/COMPANY/ROLE so align to the target column starts.",
+        "Table header labels (CONTACT, COMPANY, ...) should be slightly darker/teal-gray and sit at y=223 with the header divider at y=245; candidate header text is smaller and lighter.",
+        "Status pills are narrower and use a smaller bold font; target pills are rounder-rectangular with ~12px bold text and ~8px horizontal padding (e.g. Active pill ~56px wide, Failed ~55px wide).",
+        "Table card border should be a more visible teal-tinted border (~#99e0d6) with the row separators in the same teal tint; Add contact button and sidebar labels are close but the sidebar wordmark and nav text could be a touch darker in the target."
+      ]
+    },
+    "ssim": 0.5281
+  },
+  "27": {
+    "sample": "simple_08_team_4",
+    "tier": "simple",
+    "iteration": 0,
+    "judge": {
+      "layout": 8,
+      "spacing": 7,
+      "color": 8,
+      "typography": 6,
+      "content": 10,
+      "overall": 8,
+      "parity": false,
+      "fixes": [
+        "Heading 'Meet the team' is slightly larger and bolder in candidate and sits ~2px lower; target cap height suggests about 32px font-size, weight 700, centered at y\u2248159.",
+        "Heading color in candidate is near-black (#0b1120-ish); target uses a slightly softer dark navy such as #0f172a.",
+        "Body text in cards (role labels, subtitle) renders slightly larger/lighter in candidate; target role labels look about 14px in #64748b, positioned at y\u2248392 vs candidate 394.",
+        "Card name text is ~1px larger and heavier in candidate; target uses about 18px font-weight 600-700 in #0f172a.",
+        "Header bottom border in target is a faint line at y\u224879; ensure it matches and the 'Get started' button text weight is closer to 600 (candidate looks bolder).",
+        "Card grid column widths are off by ~1-2px at the right edge (candidate cards end at x\u22481176 vs target 1175); verify gap of 24px and card width ~251px."
+      ]
+    },
+    "ssim": 0.8226
+  },
+  "28": {
+    "sample": "simple_08_team_4",
+    "tier": "simple",
+    "iteration": 1,
+    "judge": {
+      "layout": 9,
+      "spacing": 8,
+      "color": 9,
+      "typography": 8,
+      "content": 10,
+      "overall": 9,
+      "parity": true,
+      "fixes": [
+        "Logo 'Pixelwise' sits about 1px left and 1px lower than target (target x\u224840, y\u224840); nudge horizontally by +0 to 1px if strict pixel match is needed",
+        "Card titles and name text render slightly heavier/darker than target; use font-weight 600 and text color close to #0f172a",
+        "Card avatars and card borders are shifted about 1-2px right/down relative to target; check card grid gap and padding (target card widths \u2248251px, gap \u224823px)",
+        "Nav 'Get started' button text appears slightly bolder than target; target looks like font-weight 600"
+      ]
+    },
+    "ssim": 0.8727
+  },
+  "29": {
+    "sample": "complex_36_saas_landing",
+    "tier": "complex",
+    "iteration": 3,
+    "judge": {
+      "layout": 7,
+      "spacing": 7,
+      "color": 8,
+      "typography": 6,
+      "content": 9,
+      "overall": 7,
+      "parity": false,
+      "fixes": [
+        "Section headings (e.g. 'Everything you need', 'Loved by teams everywhere', 'Simple, transparent pricing', 'Frequently asked questions') are rendered in a heavier/wider font than target; use a slightly lighter weight (~600-700) and smaller size so widths match the target (~'Loved by teams everywhere' spans 440-840px in target vs 435-846px in candidate).",
+        "Hero title is slightly bolder/wider than target; reduce font-weight to ~700 so 'Simple tools for modern teams' spans 288-992px.",
+        "Card titles and body text in feature cards are slightly offset (~1px higher/left); align text baseline and left padding to 129px inner x.",
+        "Testimonial quote text wraps differently ('support team is outstanding' breaks after 'The' in target); reduce quote card inner padding or increase font size so line breaks match, and set quote font-size near 15px.",
+        "Footer is laid out differently: target footer columns start at x=104 (brand), 527 (Product), 753 (Company), 979 (Support) with column headings in regular dark weight; candidate headings are bolder and footer copyright is centered-left at x=526 instead of centered at x=534-745. Match column headings to ~600 weight and place copyright under the Product column start at y~401.",
+        "Pricing and FAQ text is slightly darker/bolder than target; use the muted gray (#64748b-like) for body copy and a 600 weight for FAQ questions, and make the 'Choose Starter' and 'Choose Business' outline buttons use the same font weight as the target (600, not bold)."
+      ]
+    },
+    "ssim": 0.8128
+  },
+  "30": {
+    "sample": "complex_43_news_portal",
+    "tier": "complex",
+    "iteration": 4,
+    "judge": {
+      "layout": 8,
+      "spacing": 7,
+      "color": 7,
+      "typography": 5,
+      "content": 9,
+      "overall": 7,
+      "parity": false,
+      "fixes": [
+        "Card titles (hero headline, sidebar headlines, small card titles) render heavier and wider than target; use font-weight ~600 instead of 700 and reduce letter-spacing so 'New chip promises 2x battery life' ends near x=1128 as in target.",
+        "Subscribe button is rounder and bolder in candidate; target uses ~6px radius and semibold (600) text, with the label centered at y=40.",
+        "Category pills (Tech, Business, Science, Top story) are slightly larger and bolder than target; target pill text is ~12px semibold with tighter padding (~4px 10px).",
+        "Body and secondary text (hero deck, footer tagline, read-time labels, footer links) appear slightly lighter/grayer and different in font rendering; match the target text color around #64748b and weight 400.",
+        "Hero headline line 1 wraps at 'by' with slightly larger font spacing; target headline is ~32px with line-height ~45px, starting at y\u2248508 rather than 509.",
+        "Footer link and column vertical positions are within about 1-2px of target; footer column x positions (Company at 753, Support at 980) should match target exactly."
+      ]
+    },
+    "ssim": 0.8866
+  }
+}

@@ -1,0 +1,18 @@
+# Core
+playwright>=1.49
+pillow>=10.4
+numpy>=1.26
+scipy>=1.11
+scikit-image>=0.24
+pydantic>=2.8
+python-dotenv>=1.0
+anthropic>=0.40
+langgraph>=0.2
+
+# Evaluation + demo app
+pandas>=2.2
+matplotlib>=3.8
+streamlit>=1.35
+
+# Tests
+pytest>=8.0
